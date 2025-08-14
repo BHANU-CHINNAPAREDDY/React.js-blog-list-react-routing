@@ -1,0 +1,17 @@
+.user-profile-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.user-profile-img{
+    width: 200px;
+}
+.user-name{
+    color:#12022f;
+
+}
+.user-designation{
+    font-size: 18px;
+    color: #9aa5b1;
+}

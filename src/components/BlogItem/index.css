@@ -1,0 +1,22 @@
+.blog-container{
+    padding: 10px;
+}
+.blog-header-container{
+    display: flex;
+    justify-content: space-between;
+}
+.blog-title{
+    color: #12022f;
+    font-size: 20px;
+}
+.blog-date{
+    font-size: 15px;
+    color: #9aa5b1;
+}
+.blog-description{
+    font-size: 18px;
+    color: #9aa5b1;
+}
+.seperator{
+    border: 1px solid #616e7c
+}

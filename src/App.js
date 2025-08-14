@@ -1,0 +1,29 @@
+import {BrowserRouter, Route, Routes} from 'react-router-dom'
+
+import Header from './components/Header'
+import About from './components/About'
+import Home from './components/Home'
+import Contact from './components/Contact'
+import NotFound from './components/NotFound'
+
+import './App.css'
+
+const App = () => (
+  <div className="app-container">
+    <BrowserRouter> 
+      <div className="responsive-container">
+        <Header />
+        <div className="app-body">
+          <Routes>
+            <Route path="/" element={<Home/>} />
+            <Route path="/about" element={<About/>} />
+            <Route path="/contact" element={<Contact/>} />
+            <Route path='*' element={<NotFound/>} />
+          </Routes>
+        </div>
+      </div>
+    </BrowserRouter>
+  </div>
+)
+
+export default App
